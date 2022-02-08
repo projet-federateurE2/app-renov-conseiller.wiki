@@ -1,7 +1,8 @@
 
 **type(<portée>): sujet**
 
-ou type peut prendre les valeurs suivantes
+# type 
+- peut prendre les valeurs suivantes
 
 **build** : changements qui affectent le système de build ou des dépendances externes (npm, make…)  
 **ci** : changements concernant les fichiers et scripts d’intégration ou de configuration (Travis, Ansible, BrowserStack…)  
@@ -13,6 +14,8 @@ ou type peut prendre les valeurs suivantes
 **docs** : rédaction ou mise à jour de documentation  
 **test** : ajout ou modification de tests  
   
-ou portée représente la fonctionnalité impactée
+# portée 
+- représente la fonctionnalité impactée
 
-ou sujet décrit les modifications apportées en moins de 80 caractères
+# sujet 
+- décrit les modifications apportées en moins de 80 caractères
