@@ -1,5 +1,5 @@
 
-**type(<portée>): sujet**
+**type(portée): sujet**
 
 # type 
 - peut prendre les valeurs suivantes
